@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arrow Key Arcade</title>
+  <meta name="description" content="Nine original browser games, one ready to play.">
+  <meta name="theme-color" content="#190d0f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/games.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#shelf">Skip to the games</a>
+
+  <div class="app">
+    <aside class="rail" aria-label="Arcade">
+      <a class="brand" href="#top" aria-label="Arrow Key Arcade, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="20" height="20" fill="none">
+            <path d="M6.5 16h17M16 8.5 23.5 16 16 23.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Arrow Key <span>Arcade</span></span>
+      </a>
+
+      <div class="rail-count" aria-label="Nine games, one ready to play">
+        <span class="rail-number">09</span>
+        <span class="rail-count-copy">games<br>one ready to play</span>
+      </div>
+    </aside>
+
+    <main class="main" id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">Pick a game.<br>Press play.</h1>
+            <p class="hero-lede">Snake is ready to play. Eight more games are on the way.</p>
+            <a class="button button-primary" href="#shelf">Browse the games</a>
+          </div>
+
+          <a class="feature" href="#shelf" data-game="snake" aria-haspopup="dialog">
+            <span class="feature-stage">
+              <img class="feature-thumb" src="assets/art/snake.svg" alt="" width="1024" height="1024" decoding="async">
+            </span>
+            <span class="feature-caption">
+              <span class="feature-copy">
+                <span class="feature-title">Snake</span>
+                <span class="feature-meta"><span data-feature-genre>Arcade</span><span data-feature-status>Play now</span></span>
+              </span>
+              <span class="feature-open">Open game</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section class="shelf" id="shelf" aria-labelledby="shelf-title">
+        <div class="container">
+          <header class="shelf-head">
+            <h2 id="shelf-title">Games</h2>
+            <p class="shelf-count">Nine games. One is ready to play.</p>
+          </header>
+
+          <noscript>
+            <p class="shelf-note">Turn on JavaScript to open a game and play it.</p>
+          </noscript>
+
+          <div class="game-grid">
+            <a class="game-card" href="#shelf" data-game="snake" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/snake.svg" alt="" width="1024" height="1024" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Snake</span>
+                <span class="game-status" data-status>Play now</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="neon-drift" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="void-hopper" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="crypt-of-embers" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="pixel-harvest" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="rune-breaker" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="gravball" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="echo-chambers" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+
+            <a class="game-card" href="#shelf" data-game="deep-current" aria-haspopup="dialog">
+              <span class="game-sign">
+                <img class="game-thumb" src="assets/art/coming-soon.svg" alt="" width="1200" height="900" loading="lazy" decoding="async">
+              </span>
+              <span class="game-copy">
+                <span class="game-title">Coming soon</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <a class="footer-brand" href="#top">Arrow Key Arcade</a>
+          <p>Made by Drabber48</p>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="game-dialog" id="game-dialog" aria-labelledby="game-title" aria-describedby="game-tagline">
+    <div class="dialog-shell">
+      <button class="close-button" id="close-game" type="button" aria-label="Close game">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="menu-visual">
+        <figure class="menu-art" id="menu-art">
+          <img
+            id="game-art"
+            src="assets/favicon.svg"
+            alt=""
+            width="1200"
+            height="900"
+            decoding="async">
+        </figure>
+
+        <section class="game-stage" id="game-stage" aria-label="Game window" hidden>
+          <header class="stage-bar">
+            <p id="stage-status">Game preview</p>
+          </header>
+          <div class="stage-frame" id="stage-frame"></div>
+        </section>
+      </div>
+
+      <div class="menu-actions">
+        <div class="play-row">
+          <button class="button button-primary play-button" id="play-game" type="button">
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <path d="M6.2 3.8v12.4a.8.8 0 0 0 1.2.7l10-6.2a.8.8 0 0 0 0-1.4l-10-6.2a.8.8 0 0 0-1.2.7Z" fill="currentColor"/>
+            </svg>
+            <span id="play-label">Play</span>
+          </button>
+          <button class="button fullscreen-button" id="fullscreen-game" type="button" aria-label="Full screen" title="Full screen" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+              <path class="fs-enter" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path class="fs-exit" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <p class="play-note" id="play-note">This game is still in development. Play opens a short preview.</p>
+      </div>
+
+      <div class="menu-info">
+        <div>
+          <h2 id="game-title">Neon Drift</h2>
+          <p class="menu-meta"><span id="game-genre">Racing</span><span class="menu-status" id="game-status">Coming soon</span></p>
+          <p class="menu-tagline" id="game-tagline">Trade paint at full speed.</p>
+          <p class="menu-description" id="game-description">A rain-slick night circuit built for long drifts and thin margins.</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript-note">This arcade needs JavaScript to open and play games.</p></noscript>
+</body>
+</html>
